@@ -1,4 +1,4 @@
-**Current version:** v1.0 (2018) _"Haggis and tatties"_
+**Current version:** (2018) _"Haggis and tatties"_
 
 **Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
 
