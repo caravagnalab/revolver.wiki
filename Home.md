@@ -13,7 +13,6 @@ TL is  a relatively new declination of Machine Learning in which we share inform
 
 REVOLVER correlates the task of selecting _n_ **trees** from  _n_ patients for which  sequencing data from one or more  samples is available. The method, its mathematical ground and the pseudocode of the algorithm are described in the main paper. 
 
-**References**
 * Caravagna G, Giarratano Y,  Ramazzotti D, Tomlinson I, Graham TA,  Sanguinetti G,  Sottoriva A. _Detecting repeated cancer evolution in human tumours from multi-region sequencing data_. Preprint
 
 ***
