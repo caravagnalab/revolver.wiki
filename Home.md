@@ -1,12 +1,8 @@
+
 <p align="center">
   <img width="15%" height="15%" src="https://c2473ef9-a-62cb3a1a-s-sites.googlegroups.com/site/giuliocaravagna/logo.png" alt="REVOLVER logo"/>
 </p>
 
-**Current version:** (2018) _"Haggis and tatties"_
-
-**Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
-
-***
 REVOLVER is a tool for [Transfer Learning](https://en.wikipedia.org/wiki/Transfer_learning) (TL)  in Cancer Evolution. 
 
 TL is  a relatively new declination of Machine Learning in which we share information across learning tasks and domains to increase our performance. TL  is an umbrella term for several paradigms; in REVOLVER what we do is actually [Multi-task Learning](https://en.wikipedia.org/wiki/Multi-task_learning).
@@ -15,7 +11,15 @@ REVOLVER correlates the task of selecting _n_ **trees** from  _n_ patients for w
 
 * Caravagna G, Giarratano Y,  Ramazzotti D, Tomlinson I, Graham TA,  Sanguinetti G,  Sottoriva A. _Detecting repeated cancer evolution in human tumours from multi-region sequencing data_. Preprint
 
-***
-
 If you are interested in general introduction to TL, you might start from a classic: 
 * Pan SJ & Yang Q (2010). _A survey on transfer learning_. IEEE Trans Know Data Eng, 22(10), 1345–1359.
+
+***
+**Current version:** (2018) _"Haggis and tatties"_
+
+**Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
+
+_For any query about the tool, contact [giulio.caravagna@icr.ac.uk](mailto:giulio.caravagna@icr.ac.uk)_
+
+***
+
