@@ -15,7 +15,7 @@ If you are interested in general introduction to TL, you might start from a clas
 * Pan SJ & Yang Q (2010). _A survey on transfer learning_. IEEE Trans Know Data Eng, 22(10), 1345–1359.
 
 ***
-**Current version:** (2018) _"Haggis and tatties"_
+**Current version:** released ~June 2018, codename _"Haggis and tatties"_
 
 **Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
 
