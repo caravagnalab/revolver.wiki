@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img width="15%" height="15%" src="https://c2473ef9-a-62cb3a1a-s-sites.googlegroups.com/site/giuliocaravagna/logo.png" alt="REVOLVER logo"/>
+<a href="https://imgbb.com/"><img src="https://image.ibb.co/m2LenJ/logo.png" alt="logo" border="0"></a>
 </p>
 
 REVOLVER is a tool for [Transfer Learning](https://en.wikipedia.org/wiki/Transfer_learning) (TL)  in Cancer Evolution. 
