@@ -20,6 +20,17 @@ If you are interested in general introduction to TL, you might start from a clas
 **Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
 
 _For any query about the tool, contact [giulio.caravagna@icr.ac.uk](mailto:giulio.caravagna@icr.ac.uk); for requests of support open an issue here on Github_
+***
 
+## Installation
+```R
+install.packages("devtools")
+library(devtools)
+devtools::install_github("caravagn/pio")
+install.packages("dendextend")
+install.packages("igraph")
+install.packages("dynamicTreeCut")
+devtools::install_github("caravagn/revolver")
+```
 ***
 
