@@ -23,13 +23,17 @@ _For any query about the tool, contact [giulio.caravagna@icr.ac.uk](mailto:giuli
 ***
 
 ## Installation
+
+
 ```R
+# Required external packages available on CRAN
+install.packages(
+   c("cluster", "crayon", "dendextend", "dynamicTreeCut", "doParallel", "foreach", "igraph", "parallel"),   
+   dependencies = TRUE)
+
+# Required external packages available on GitHub, plus REVOLVER
 install.packages("devtools")
-library(devtools)
 devtools::install_github("caravagn/pio")
-install.packages("dendextend")
-install.packages("igraph")
-install.packages("dynamicTreeCut")
 devtools::install_github("caravagn/revolver")
 ```
 ***
