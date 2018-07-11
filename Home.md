@@ -28,7 +28,8 @@ _For any query about the tool, contact [giulio.caravagna@icr.ac.uk](mailto:giuli
 ```R
 # Required external packages available on CRAN
 install.packages(
-   c("cluster", "crayon", "dendextend", "dynamicTreeCut", "doParallel", "foreach", "igraph", "parallel"),   
+   c("cluster", "crayon", "dendextend", "dynamicTreeCut", 
+     "doParallel", "foreach", "igraph", "parallel"),   
    dependencies = TRUE)
 
 # Required external packages available on GitHub, plus REVOLVER
