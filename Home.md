@@ -9,7 +9,7 @@ TL is  a relatively new declination of Machine Learning in which we share inform
 
 REVOLVER correlates the task of selecting _n_ **trees** from  _n_ patients for which  sequencing data from one or more  samples is available. The method, its mathematical ground and the pseudocode of the algorithm are described in the main paper. 
 
-* G. Caravagna, Y. Giarratano, D. Ramazzoti, I. Tomlinson, T.A. Graham, G. Sanguinetti, A. Sottoriva. Detecting repeated cancer evolution in human tumours from multi-region sequencing data. To appear, 2018.
+* G. Caravagna, Y. Giarratano, D. Ramazzoti, I. Tomlinson, T.A. Graham, G. Sanguinetti, A. Sottoriva. Detecting repeated cancer evolution in human tumours from multi-region sequencing data. Nature Methods 15, 707–714 (2018).
 
 If you are interested in general introduction to TL, you might start from a classic: 
 * Pan SJ & Yang Q (2010). _A survey on transfer learning_. IEEE Trans Know Data Eng, 22(10), 1345–1359.
