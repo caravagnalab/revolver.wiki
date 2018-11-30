@@ -15,7 +15,7 @@ I am trying to provide fast response to general queries about the tool and the a
 
 ***
 **Current main version:** released ~June 2018, codename _"Haggis and tatties"_ 
-**Last modification:** see [RAEDME] (https://github.com/caravagn/revolver/edit/master/README.md) 
+**Last modification:** see [RAEDME](https://github.com/caravagn/revolver/README.md) 
 
 
 **Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
