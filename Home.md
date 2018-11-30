@@ -14,7 +14,9 @@ REVOLVER correlates the task of selecting _n_ **trees** from  _n_ patients for w
 I am trying to provide fast response to general queries about the tool and the analysis, as well as bug fixing. If you have a question please look at the [open](https://github.com/caravagn/revolver/issues) and [closed](https://github.com/caravagn/revolver/issues?q=is%3Aissue+is%3Aclosed) issues to see if your question has been already addressed.
 
 ***
-**Current version:** released ~June 2018, codename _"Haggis and tatties"_
+**Current main version:** released ~June 2018, codename _"Haggis and tatties"_ 
+**Last modification:** see [RAEDME] (https://github.com/caravagn/revolver/edit/master/README.md) 
+
 
 **Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna)], _Institute of Cancer Research, UK_.
 
