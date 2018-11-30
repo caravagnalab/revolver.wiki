@@ -19,13 +19,13 @@ I am trying to provide fast response to general queries about the tool and the a
 **News:** see [README](https://github.com/caravagn/revolver/README.md) 
 
 
-**Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) [[@gcaravagna](https://twitter.com/gcaravagna); [giulio.caravagna@icr.ac.uk](mailto:giulio.caravagna@icr.ac.uk)], _Institute of Cancer Research, UK_.
+**Author:** [Giulio Caravagna](https://sites.google.com/site/giuliocaravagna/) , _Institute of Cancer Research, UK_.
 
-Contact ; for requests of support open an issue here on Github_
+**Contact:** [[@gcaravagna](https://twitter.com/gcaravagna); [giulio.caravagna@icr.ac.uk](mailto:giulio.caravagna@icr.ac.uk)]
+
 ***
 
 ## Installation
-
 
 ```R
 
